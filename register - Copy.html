@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration - Paramount Book Store</title>
+  <style>
+    body {
+      background-image: url('image/h21.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: black;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    nav a {
+      border: 2px solid teal;
+      color: white;
+      background-color: teal;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 5px;
+      display: inline-block;
+    }
+
+    .form-box {
+      width: 40%;
+      margin: 40px auto;
+      background-color: pink;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+
+    .form-box h2 {
+      text-align: center;
+      color: teal;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .gender-group {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 5px;
+    }
+
+    .gender-group label {
+      font-weight: normal;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      width: 48%;
+      background-color: teal;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background-color: darkcyan;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image/crc.jpg" alt="Left Image" style="height: 80px;">
+    <h2>Paramount Book Store</h2>
+    <img src="image/crc.jpg" alt="Right Image" style="height: 80px;">
+  </header>
+
+  <nav>
+    <a href="main.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="contact.html">Contact</a>
+    <a href="register.html">Registration</a>
+  </nav>
+
+  <div class="form-box">
+    <h2>Registration Form</h2>
+    <form>
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Create a password" required>
+
+      <label>Gender:</label>
+      <div class="gender-group">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <label for="category">Favorite Category:</label>
+      <select id="category" required>
+        <option value="">-- Select Category --</option>
+        <option value="Science">Science</option>
+        <option value="Islamic">Islamic</option>
+        <option value="History">History</option>
+        <option value="Children">Children</option>
+        <option value="Novels">Novels</option>
+      </select>
+
+      <div class="button-group">
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

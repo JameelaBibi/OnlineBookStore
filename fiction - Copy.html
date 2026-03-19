@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fiction Books</title>
+  <style>
+    body {
+      background-image: url('image/h26.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav a {
+      border: 2px solid teal;
+      color: white;
+      background-color: teal;
+      padding: 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 0 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: darkcyan;
+    }
+
+    table {
+      width: 90%;
+      border-collapse: collapse;
+      margin: 30px auto;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 15px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: white;
+      margin: 0;
+    }
+
+    marquee h1 {
+      margin: 10px 0;
+    }
+
+    button {
+      background-color: teal;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: darkcyan;
+    }
+  </style>
+
+  <script>
+    function handleBuy() {
+      alert("Please enter your contact info. Then your book will be purchased successfully.");
+    }
+
+    function handleRead() {
+      alert("Please register yourself first to read this book online.");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <img src="image/h4.jpg" alt="Left Image" style="height: 80px; width:100px">
+    <h2>Categories</h2>
+    <img src="image/h4.jpg" alt="Right Image" style="height: 80px; width:100px">
+  </header><br><br>
+
+  <nav><center> 
+    <a href="categories.html">Back</a>
+    <a href="science.html">Science Books</a>
+    <a href="fiction.html">Fiction Books</a>
+    <a href="islam.html">Islamic Books</a>
+    <a href="children.html">Children Books</a>
+  </center></nav>
+
+  <marquee><h1>Our Fiction Books – Read & Buy</h1></marquee>
+
+  <table>
+    <tr> 
+      <th>Book Image</th>
+      <th>Book Name</th>
+      <th>Author</th>
+      <th>Price</th>
+      <th>Read</th>
+      <th>Buy</th>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h44.jpg" alt="The Alchemist" style="height: 200px; width:200px"></td>
+      <td>The Alchemist</td>
+      <td>Paulo Coelho</td>
+      <td>Rs. 799</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h43.jpg" alt="To Kill a Mockingbird" style="height: 200px; width:200px"></td>
+      <td>To Kill a Mockingbird</td>
+      <td>Harper Lee</td>
+      <td>Rs. 950</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h45.jpg" alt="1984" style="height: 200px; width:200px"></td>
+      <td>1984</td>
+      <td>George Orwell</td>
+      <td>Rs. 870</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h46.jpg" alt="Pride and Prejudice" style="height: 200px; width:200px"></td>
+      <td>Pride and Prejudice</td>
+      <td>Jane Austen</td>
+      <td>Rs. 820</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h47.jpg" alt="The Book Thief" style="height: 200px; width:200px"></td>
+      <td>The Book Thief</td>
+      <td>Markus Zusak</td>
+      <td>Rs. 880</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+  </table>
+
+</body>
+</html>

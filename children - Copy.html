@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Children Books</title>
+  <style>
+    body {
+      background-image: url('image/h35.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav a:hover {
+      background-color: darkcyan;
+    }
+
+    td, th {
+      border: 1px solid black;
+      padding: 15px;
+      background-color: white;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: white;
+    }
+
+    button {
+      background-color: teal;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkcyan;
+    }
+  </style>
+
+  <script>
+    function handleBuy() {
+      alert("Please enter your contact info. Then your book will be purchased successfully.");
+    }
+
+    function handleRead() {
+      alert("Please register yourself first to read this book online.");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <img src="image/h4.jpg" alt="Left Image" style="height: 80px; width:100px">
+    <h2>Categories</h2>
+    <img src="image/h4.jpg" alt="Right Image" style="height: 80px; width:100px">
+  </header>
+
+  <br><br>
+
+<nav><center> 
+<a href="categories.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Back</a>
+    <a href="science.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Science Books</a>
+    <a href="fiction.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Fiction Books</a>
+    <a href="islam.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Islamic Books</a>
+    <a href="children.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Children Books</a>
+  </center></nav>
+
+
+  <br><br>
+
+  <marquee><h1>📚 Our Children Books – Read & Enjoy</h1></marquee>
+
+  <table border="2" align="center">
+    <tr> 
+      <th>Book Image</th>
+      <th>Book Name</th>
+      <th>Author</th>
+      <th>Price</th>
+      <th>Read</th>
+      <th>Buy</th>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h35.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Charlotte's Web</td>
+      <td>E. B. White</td>
+      <td>Rs. 650</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h36.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Harry Potter and the Sorcerer's Stone</td>
+      <td>J.K. Rowling</td>
+      <td>Rs. 1200</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h37.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>The Cat in the Hat</td>
+      <td>Dr. Seuss</td>
+      <td>Rs. 500</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h38.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Diary of a Wimpy Kid</td>
+      <td>Jeff Kinney</td>
+      <td>Rs. 850</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h50.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Matilda</td>
+      <td>Roald Dahl</td>
+      <td>Rs. 900</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+  </table>
+
+</body>
+</html>

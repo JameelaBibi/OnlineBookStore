@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Islamic Books</title>
+  <style>
+    body {
+      background-image: url('image/h40.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav a:hover {
+      background-color: darkcyan;
+    }
+
+    td, th {
+      border: 1px solid black;
+      padding: 15px;
+      background-color: white;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: white;
+    }
+
+    button {
+      background-color: teal;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkcyan;
+    }
+  </style>
+
+  <script>
+    function handleBuy() {
+      alert("Please enter your contact info. Then your book will be purchased successfully.");
+    }
+
+    function handleRead() {
+      alert("Please register yourself first to read this book online.");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <img src="image/h4.jpg" alt="Left Image" style="height: 80px; width:100px">
+    <h2>Categories</h2>
+    <img src="image/h4.jpg" alt="Right Image" style="height: 80px; width:100px">
+  </header>
+
+  <br><br>
+
+<nav><center> 
+<a href="categories.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Back</a>
+    <a href="science.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Science Books</a>
+    <a href="fiction.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Fiction Books</a>
+    <a href="islam.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Islamic Books</a>
+    <a href="children.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Children Books</a>
+  </center></nav>
+
+
+  <br><br>
+  <h1 style="text-align: center;">Our Islamic Books – Read & Buy</h1>
+
+  <table border="2" align="center">
+    <tr>
+      <th>Book Image</th>
+      <th>Book Name</th>
+      <th>Author</th>
+      <th>Price</th>
+      <th>Read</th>
+      <th>Buy</th>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h40.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Seerat-un-Nabi (ﷺ)</td>
+      <td>Shibli Nomani</td>
+      <td>Rs. 1100</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h48.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Islamic Way of Life</td>
+      <td>Abul A'la Maududi</td>
+      <td>Rs. 750</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h49.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>In the Footsteps of the Prophet</td>
+      <td>Tariq Ramadan</td>
+      <td>Rs. 900</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h41.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Don't Be Sad</td>
+      <td>Aaidh ibn Abdullah al-Qarni</td>
+      <td>Rs. 850</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h42.jpg" alt="Book Image" style="height: 200px; width:200px"></td>
+      <td>Fortress of the Muslim</td>
+      <td>Sa'id bin Ali bin Wahf Al-Qahtani</td>
+      <td>Rs. 650</td>
+      <td><button onclick="handleRead()">Read</button></td>
+      <td><button onclick="handleBuy()">Buy</button></td>
+    </tr>
+  </table>
+
+</body>
+</html>

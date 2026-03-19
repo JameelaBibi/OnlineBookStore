@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us - Paramount Book Store</title>
+  <style>
+    body {
+      background-image: url('image/h21.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    nav a {
+      border: 2px solid teal;
+      color: white;
+      background-color: teal;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 5px;
+      display: inline-block;
+    }
+
+    h1, p {
+      text-align: center;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 50px;
+      padding: 40px;
+      flex-wrap: wrap;
+    }
+
+    .form-box {
+      width: 40%;
+      background-color: pink;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+      color: black;
+    }
+
+    .form-box h2 {
+      text-align: center;
+      color: teal;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type="submit"], input[type="reset"] {
+      width: 48%;
+      background-color: teal;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: darkcyan;
+    }
+
+    .contact-info {
+      width: 40%;
+      background-color: pink;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+      color: black;
+    }
+
+    .contact-info h3 {
+      color: teal;
+      text-align: center;
+    }
+
+    @media screen and (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .form-box, .contact-info {
+        width: 90%;
+      }
+
+      input[type="submit"], input[type="reset"] {
+        width: 100%;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image/crc.jpg" alt="Left Image" style="height: 80px;">
+    <h2>Paramount Book Store</h2>
+    <img src="image/crc.jpg" alt="Right Image" style="height: 80px;">
+  </header>
+
+  <nav>
+    <a href="main.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="contact.html">Contact</a>
+    <a href="register.html">Registration</a>
+  </nav>
+
+  <h1>Contact Us</h1>
+  <p>"Have questions? We'd love to hear from you!"</p>
+
+  <div class="container">
+    <!-- Left side: Contact Form -->
+    <div class="form-box">
+      <h2>Send a Message</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Your Email">
+
+        <label for="subject">Subject:</label>
+        <select id="subject">
+          <option value="">-- Select Subject --</option>
+          <option value="Science">Science</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Islam">Islam</option>
+          <option value="Children">Children</option>
+        </select>
+
+        <label>Gender:</label>
+        <div style="margin-top: 5px; margin-bottom: 10px;">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+        </div>
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+
+        <div style="display: flex; justify-content: space-between;">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </div>
+      </form>
+    </div>
+
+    <!-- Right side: Contact Info -->
+    <div class="contact-info">
+      <h3>📍 Contact Information</h3>
+      <p><strong>Address:</strong> Paramount Book Store, Mall Road, Lahore</p>
+      <p><strong>Phone:</strong> +92 300 1234567</p>
+      <p><strong>Email:</strong> support@paramountbooks.com</p>
+      <p><strong>Timings:</strong> Mon - Sat, 10:00 AM to 7:00 PM</p>
+    </div>
+  </div>
+
+</body>
+</html>

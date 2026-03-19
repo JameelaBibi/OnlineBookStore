@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Science</title>
+  <style>
+    body {
+      background-image: url('image/h29.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+
+    nav a:hover {
+      background-color: darkcyan;
+    }
+
+    td, th {
+      border: 1px solid black;
+      padding: 15px;
+      background-color: white;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: white;
+    }
+
+    button {
+      padding: 8px 15px;
+      background-color: teal;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkcyan;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image/h4.jpg" alt="Left Image" style="height: 80px; width:100px">
+    <h2>Categories</h2>
+    <img src="image/h4.jpg" alt="Right Image" style="height: 80px; width:100px">
+  </header>
+
+  <br><br>
+
+  <nav><center> 
+<a href="categories.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Back</a>
+    <a href="science.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Science Books</a>
+    <a href="fiction.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Fiction Books</a>
+    <a href="islam.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Islamic Books</a>
+    <a href="children.html" style="border: 2px solid teal; color: white; background-color: teal; padding: 10px; border-radius: 5px;">Children Books</a>
+  </center></nav>
+
+  <br><br>
+
+  <marquee><h1>🔬 Our Science Books – Read & Buy</h1></marquee>
+
+  <table border="2" align="center">
+    <tr> 
+      <th>Image</th>
+      <th>Book Name</th>
+      <th>Author</th>
+      <th>Price</th>
+      <th>Online Read</th>
+      <th>Buy</th>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h34.jpg" style="height: 200px; width:200px"></td>
+      <td>A Brief History of Time</td>
+      <td>Stephen Hawking</td>
+      <td>Rs. 1200</td>
+      <td><button onclick="readBook()">Read</button></td>
+      <td><button onclick="buyBook()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h31.jpg" style="height: 200px; width:200px"></td>
+      <td>The Elegant Universe</td>
+      <td>Brian Greene</td>
+      <td>Rs. 1500</td>
+      <td><button onclick="readBook()">Read</button></td>
+      <td><button onclick="buyBook()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h30.jpg" style="height: 200px; width:200px"></td>
+      <td>The Gene: An Intimate History</td>
+      <td>Siddhartha Mukherjee</td>
+      <td>Rs. 1000</td>
+      <td><button onclick="readBook()">Read</button></td>
+      <td><button onclick="buyBook()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h32.jpg" style="height: 200px; width:200px"></td>
+      <td>The Origin of Species</td>
+      <td>Charles Darwin</td>
+      <td>Rs. 2000</td>
+      <td><button onclick="readBook()">Read</button></td>
+      <td><button onclick="buyBook()">Buy</button></td>
+    </tr>
+
+    <tr> 
+      <td><img src="image/h33.jpg" style="height: 200px; width:200px"></td>
+      <td>Thinking, Fast and Slow</td>
+      <td>Daniel Kahneman</td>
+      <td>Rs. 2500</td>
+      <td><button onclick="readBook()">Read</button></td>
+      <td><button onclick="buyBook()">Buy</button></td>
+    </tr>
+  </table>
+
+  <!-- JavaScript Alert Functionality -->
+  <script>
+    function buyBook() {
+      alert(" Please enter your contact info to proceed.\n Book bought successfully!");
+    }
+
+    function readBook() {
+      alert(" Please register yourself first to read this book.");
+    }
+  </script>
+
+</body>
+</html>
